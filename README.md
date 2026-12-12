@@ -6,7 +6,7 @@ Product Builder with 7+ years of experience spanning Product Management, Softwar
 
 My work spans Mobility, Logistics, FinTech, and Venture Building, collaborating with cross-functional teams across Engineering, Design, Business, and Operations to build, launch, and scale products.
 
-I've Supported [100+ Founders & Businesses](https://lnkd.in/p/dQMuhuQw) across Uganda, Kenya and [Tanzania](https://lnkd.in/p/dQMuhuQw), helping them build products, launch to market, and grow revenue. I've done this while working with ecosystem players like SafeBoda, StartHub Africa, Stanbic Bank, UNDP, National ICT Innovation Hub, among others.
+I've Supported [Founders & Businesses](https://lnkd.in/p/dQMuhuQw) across Uganda, Kenya and [Tanzania](https://lnkd.in/p/dQMuhuQw), helping them build products, launch to market, and grow revenue. I've done this while working with ecosystem players like SafeBoda, StartHub Africa, Stanbic Bank, UNDP, National ICT Innovation Hub, among others.
 
 My technical stack includes deep learning frameworks (TensorFlow, PyTorch), LLM fine-tuning and prompt engineering, vector databases, and cloud-native ML infrastructure. I've built autonomous systems, recommendation engines, and generative AI applications that serve real users and generate real results.
 
