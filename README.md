@@ -2,7 +2,7 @@
 
 ### About Me
 
-Product Builder with 7+ years of experience spanning Product Management, Software Engineering, and Venture Building. I work at the intersection of technology, business, and artificial intelligence, translating complex problems into products that deliver measurable business value.e. 
+Product Builder with 7+ years of experience spanning Product Management, Software Engineering, and Venture Building. I work at the intersection of technology, business, and artificial intelligence, translating complex problems into products that deliver measurable business value.
 
 My work spans Mobility, Logistics, FinTech, and Venture Building. Collaborating with cross-functional teams across Engineering, Design, Business, and Operations to build, launch, and scale products.
 
