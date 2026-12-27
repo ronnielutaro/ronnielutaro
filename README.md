@@ -8,6 +8,6 @@ My work spans Mobility, Logistics, FinTech, and Venture Building. Collaborating 
 
 I've supported [Founders & Businesses](https://lnkd.in/p/dQMuhuQw) across Uganda, Kenya and [Tanzania](https://lnkd.in/p/dQMuhuQw), helping them build products, launch to market, and grow revenue. I've done this while working with ecosystem players like SafeBoda, StartHub Africa, Stanbic Bank, UNDP, National ICT Innovation Hub, among others.
 
-My current technical stack includes AI evaluation (Evals), and cloud-native Machine Learning infrastructure. My work focuses on building reliable, recommendation engines, scalable intelligent and autonomous systems that solve real-world business problems.
+My current technical stack includes AI evaluation (Evals), and cloud-native Machine Learning infrastructure. My work focuses on building reliable, scalable, intelligent and autonomous systems that solve real-world business problems.
 
 I also write about the technologies, ideas, and innovations shaping Africa's future through **African Market Intelligence**, a monthly [Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7446446962318475264) exploring emerging technologies, the future of work, and opportunities for African innovation. If you’re building, scaling, or investing in Africa, **Let’s Connect** on [LinkedIn](https://www.linkedin.com/in/ronnie-lutaro-b73240aa/).
